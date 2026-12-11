@@ -1,0 +1,55 @@
+name: Suggest a feature
+description: Something Dayline should do, or do differently.
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please [search the existing requests](https://github.com/Olli0103/dayline-feedback/issues?q=is%3Aissue+label%3Afeature) and the [roadmap](https://dayline-todo.app/roadmap) first. If your idea is already there, add a 👍 to that issue instead of opening a new one.
+
+        **This page is public.** Leave out your server's address, access tokens and real tasks.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposal
+      description: How could Dayline solve it? A rough idea is enough.
+    validations:
+      required: true
+  - type: dropdown
+    id: devices
+    attributes:
+      label: Devices
+      description: Where would you use it? Choose all that apply.
+      multiple: true
+      options:
+        - iPhone
+        - iPhone Duo
+        - Mac
+        - Apple Watch
+    validations:
+      required: true
+  - type: dropdown
+    id: web-app
+    attributes:
+      label: Does the OpenTodo web app already have it?
+      description: Dayline can only show what the OpenTodo server offers. If the web app can do it, the server most likely can.
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Optional. Examples from other apps or sketches. No screenshots with real tasks.
+    validations:
+      required: false

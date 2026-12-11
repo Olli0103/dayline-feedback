@@ -1,0 +1,79 @@
+name: Report a bug
+description: Something in Dayline doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please [search the existing issues](https://github.com/Olli0103/dayline-feedback/issues?q=is%3Aissue) first.
+
+        **This page is public.** Leave out your server's address, access tokens and passwords, and don't show real tasks. Privacy or security problems don't belong here: use the contact address on the [support page](https://dayline-todo.app/support).
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      description: Where does it happen? Pick the one you saw it on; mention others in the steps.
+      options:
+        - iPhone
+        - iPhone Duo
+        - Mac
+        - Apple Watch
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      description: For example iOS 26.2, macOS 26.1 or watchOS 26.2.
+      placeholder: iOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Dayline build
+      description: Settings in Dayline shows the version and build number.
+      placeholder: 0.9.0 (123)
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: OpenTodo server version
+      description: The version of the OpenTodo server you connect to, if you know it. Not its address.
+      placeholder: 1.18.0
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, one step per line? Use made-up task names.
+      placeholder: |
+        1. Open Today
+        2. Tap +
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include the exact words of any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or a recording
+      description: |
+        Optional. Drag files here.
+        **Warning: everyone can see them.** Don't show real tasks, projects, names, email addresses or your server's address. Use a test account or cover the text first.
+    validations:
+      required: false

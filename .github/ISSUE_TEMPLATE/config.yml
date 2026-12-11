@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support
+    url: https://dayline-todo.app/support
+    about: Help with setting up and using Dayline, and answers to common questions.
+  - name: Security or privacy problem
+    url: https://dayline-todo.app/support
+    about: Please don't report these in public. Use the contact address on the support page.
