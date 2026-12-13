@@ -2,21 +2,23 @@
 
 Bug reports and feature requests for [Dayline](https://dayline-todo.app), the native app for iPhone, Mac and Apple Watch that works with your own [OpenTodo](https://open-todo.app/) server.
 
-This repository holds no code. It is the public place to tell us what is broken and what is missing, and to see what others have asked for.
+**[Dayline feedback has moved to the app repository](https://github.com/OpenTodoApp/dayline-todo/issues).**
+
+Older TestFlight builds still open the forms here. If you have already filed a report, you don't need to file it again. Please use the links below for new reports.
 
 ## Report a bug or suggest a feature
 
-1. **Search first.** Look through the [open and closed issues](https://github.com/Olli0103/dayline-feedback/issues?q=is%3Aissue). If your bug or idea is already there, vote for it (see below) and add a comment only when you have new details.
+1. **Search first.** Look through the [open and closed issues](https://github.com/OpenTodoApp/dayline-todo/issues?q=is%3Aissue). If your bug or idea is already there, vote for it (see below) and add a comment only when you have new details.
 2. **Open an issue** with one of the forms:
-   - [Report a bug](https://github.com/Olli0103/dayline-feedback/issues/new?template=bug.yml)
-   - [Suggest a feature](https://github.com/Olli0103/dayline-feedback/issues/new?template=feature.yml)
+   - [Report a bug](https://github.com/OpenTodoApp/dayline-todo/issues/new?template=bug_report.yml)
+   - [Suggest a feature](https://github.com/OpenTodoApp/dayline-todo/issues/new?template=feature_request.yml)
 3. One bug or one idea per issue.
 
 You need a GitHub account. If you don't have one, write to [contact@dayline-todo.app](mailto:contact@dayline-todo.app) instead.
 
 ## Voting
 
-Add a 👍 reaction to the first post of an issue. That is the vote we count: the list of [most wanted requests](https://github.com/Olli0103/dayline-feedback/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc) is sorted by it.
+Add a 👍 reaction to the first post of an issue. That is the vote we count: the list of [most wanted requests](https://github.com/OpenTodoApp/dayline-todo/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc) is sorted by it.
 
 Please don't post "+1" or "me too" comments. They notify everyone who follows the issue and don't change the order.
 
@@ -33,20 +35,6 @@ If you posted something by mistake, edit the issue and write to [contact@dayline
 ## Privacy and security problems
 
 Don't open an issue for something that could put other people's data at risk. Write to the contact address on the [support page](https://dayline-todo.app/support) instead. We'll answer there and publish the fix in the changelog.
-
-## What the labels mean
-
-| Label | Meaning |
-| --- | --- |
-| `bug` | Something in Dayline doesn't work as it should. |
-| `feature` | A request for something new or different. |
-| `question` | We need more information before we can act. |
-| `needs-server` | Depends on something the OpenTodo server has to offer first. |
-| `on-roadmap` | Already on the [roadmap](https://dayline-todo.app/roadmap). |
-| `planned` | Accepted and scheduled for an upcoming version. |
-| `shipped` | Released. The [changelog](https://dayline-todo.app/changelog) says in which version. |
-| `duplicate` | Already reported. The comment links the issue to follow. |
-| `wontfix` | We won't do this. The comment says why. |
 
 Dayline is a client for OpenTodo. Problems with the OpenTodo server or its web app belong in the [OpenTodo project](https://open-todo.app/).
 
